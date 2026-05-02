@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黄灿 - 简历</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: #f5f5f5; color: #333; line-height: 1.6; }
+    .container { max-width: 800px; margin: 40px auto; background: #fff; box-shadow: 0 2px 20px rgba(0,0,0,0.1); border-radius: 8px; overflow: hidden; }
+    .header { background: linear-gradient(135deg, #1a73e8, #0d47a1); color: #fff; padding: 40px; text-align: center; }
+    .header h1 { font-size: 32px; margin-bottom: 8px; }
+    .header p { font-size: 16px; opacity: 0.9; }
+    .contact { display: flex; justify-content: center; gap: 30px; margin-top: 15px; flex-wrap: wrap; font-size: 14px; }
+    .contact span::before { margin-right: 6px; }
+    .content { padding: 30px 40px; }
+    .section { margin-bottom: 25px; }
+    .section-title { font-size: 20px; color: #1a73e8; border-bottom: 2px solid #1a73e8; padding-bottom: 6px; margin-bottom: 15px; }
+    .item { margin-bottom: 18px; }
+    .item-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; }
+    .item-title { font-size: 16px; font-weight: bold; color: #222; }
+    .item-sub { color: #666; font-size: 14px; }
+    .item-date { color: #999; font-size: 13px; white-space: nowrap; }
+    .tag { display: inline-block; background: #e8f0fe; color: #1a73e8; padding: 2px 10px; border-radius: 12px; font-size: 13px; margin: 2px 4px 2px 0; }
+    ul { padding-left: 20px; }
+    ul li { margin-bottom: 4px; font-size: 14px; }
+    .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .skill-item { font-size: 14px; }
+    .skill-item strong { color: #555; min-width: 80px; display: inline-block; }
+    .self-eval { font-size: 14px; color: #555; }
+    @media (max-width: 600px) {
+      .container { margin: 0; border-radius: 0; }
+      .header { padding: 25px 20px; }
+      .content { padding: 20px; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .item-header { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>黄灿</h1>
+      <p>意向岗位：技术支持 / 运维工程师</p>
+      <div class="contact">
+        <span>155-2355-2061</span>
+        <span>3289745344@qq.com</span>
+        <span>GitHub: github.com/hc0409</span>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <div class="section">
+        <h2 class="section-title">教育背景</h2>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">重庆城市科技学院</span>
+            <span class="item-date">2022.09 - 至今</span>
+          </div>
+          <div class="item-sub">本科 | 计算机科学与技术 | 绩点：3.2/4.0</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">专业技能</h2>
+        <div class="skills-grid">
+          <div class="skill-item"><strong>操作系统：</strong>熟悉 Windows，掌握 Linux 常用命令</div>
+          <div class="skill-item"><strong>数据库：</strong>熟悉 MySQL，掌握增删改查、多表连接查询</div>
+          <div class="skill-item"><strong>后端开发：</strong>掌握 Java、Spring Boot、MyBatis 框架</div>
+          <div class="skill-item"><strong>前端开发：</strong>掌握 Vue、Element UI、Axios、Node.js</div>
+          <div class="skill-item"><strong>开发工具：</strong>熟练使用 IDEA、Git、Maven</div>
+          <div class="skill-item"><strong>服务器：</strong>熟悉 Linux 环境，可独立部署后端项目</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">项目经历</h2>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">社区垃圾管理系统</span>
+            <span class="item-date">2025.03 - 2025.04</span>
+          </div>
+          <ul>
+            <li>负责用户管理模块，支持居民注册/登录、个人信息维护、搜索用户、分页查询用户列表</li>
+            <li>后端：Spring Boot + MyBatis + MySQL，完成用户相关的增删改查接口</li>
+            <li>前端：Vue + Element UI + Axios，实现用户管理页面的交互与展示</li>
+            <li>负责将后端项目部署至阿里云服务器，完成环境搭建与上线运行</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">校园失物招领系统</span>
+            <span class="item-date">2025.06 - 2025.07</span>
+          </div>
+          <ul>
+            <li>独立负责全部开发工作，包括需求分析、数据库设计、前后端开发及部署</li>
+            <li>搭建项目基础框架：Spring Boot + Vue + MyBatis，配置 Tomcat 服务器实现前后端联调</li>
+            <li>实现用户模块功能：注册、登录、个人信息管理</li>
+            <li>支持失物发布、认领申请、物品搜索，有效提升校园失物招领效率</li>
+            <li>项目源码部署至 GitHub 进行版本管理，展示后获得老师认可</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">荣誉证书</h2>
+        <div class="item">
+          <span class="tag">英语四级（CET-4）</span>
+          <span class="tag">国家励志奖学金</span>
+          <span class="tag">优秀学生干部</span>
+          <span class="tag">优秀共青团员</span>
+          <span class="tag">精神文明先进个人</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">校园经历</h2>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">校团委组织部 | 干部</span>
+            <span class="item-date">2022.09 - 2023.06</span>
+          </div>
+          <ul>
+            <li>参与校园活动的组织策划与执行，包括人员安排及物资协调</li>
+            <li>负责活动宣传工作，通过多种渠道提升活动影响力，吸引学生参与</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">自我评价</h2>
+        <p class="self-eval">主修计算机科学与技术专业，具备扎实的专业基础和良好的学习能力；对技术有热情，乐于接触新工具与新技术；性格踏实稳重，做事细致有耐心，具备良好的沟通与团队协作能力；有较强的独立工作能力，也能快速融入团队，适应新环境。</p>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
